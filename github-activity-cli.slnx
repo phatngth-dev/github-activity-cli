@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GitHubActivity.Application/GitHubActivity.Application.csproj" />
+    <Project Path="src/GitHubActivity.Cli/GitHubActivity.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GitHubActivity.Application.Unit.Tests/GitHubActivity.Application.Unit.Tests.csproj" />
+    <Project Path="tests/GitHubActivity.Cli.Tests/GitHubActivity.Cli.Tests.csproj" />
+    <Project Path="tests/GitHubActivity.Integration.Tests/GitHubActivity.Integration.Tests.csproj" />
+  </Folder>
+</Solution>
